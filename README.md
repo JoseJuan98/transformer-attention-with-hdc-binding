@@ -10,12 +10,12 @@
   <a href="https://www.python.org/downloads/"><img alt="Python" src="https://img.shields.io/badge/python-3.11+-green.svg"/></a>
   <a href="https://pytorch.org/"><img alt="Python" src="https://img.shields.io/badge/PyTorch-2.6+-orange.svg"/></a>
   <br>
-  <a href=""><b>📄 Paper Link (TBD)</b>️</a>
+  <a href="https://doi.org/10.1109/IJCNN69854.2026.11729224"><b>📄 Paper Link</b>️</a>
   <br>
   <a href="https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:2007017"><b>📄 Thesis Link</b></a>
 </div>
 
-This repository contains the code and resources for my Master's thesis [1], which explores the use of Hyperdimensional Computing (HDC)
+This repository contains the code and resources for my Master's thesis [1] and paper [2], which explores the use of Hyperdimensional Computing (HDC)
 binding methods to enhance positional encoding in Transformer models. The project primarily focuses on time series classification (TSC),
 with potential extensions to natural language processing (NLP) tasks.
 
@@ -72,7 +72,7 @@ Instead of simple addition, this work explores using HDC binding operations (e.g
 2. **Time Series Classification:** Apply the developed models to a diverse range of univariate and multivariate time series datasets from the UCR/UEA archive.
 3. **Comparison with Baselines:** Compare the performance of HDC-based positional encoding against strong baselines, including:
    * Vanilla Transformer with standard positional encoding adapted for time series.
-   * ConvTran (Foumani et al., 2024) [3], a state-of-the-art model for time series classification.
+   * ConvTran (Foumani et al., 2024) [4], a state-of-the-art model for time series classification.
 4. **Experimental Evaluation:** Systematically investigate the impact of different similarity shapes in absolute position encoding and their interaction with binding methods.
 5. **Scalability Analysis:** Examine how the benefits of HDC binding scale with model capacity and depth.
 6. **Potential NLP Extension:** If time and resources allow, explore the application of HDC binding to a small-scale NLP task.
@@ -81,9 +81,9 @@ Instead of simple addition, this work explores using HDC binding operations (e.g
 
 This project builds upon the following key concepts and research:
 
-* **Transformers:** The fundamental architecture for sequence processing, as introduced in "Attention is all you need" (Vaswani et al., 2017) [2].
+* **Transformers:** The fundamental architecture for sequence processing, as introduced in "Attention is all you need" (Vaswani et al., 2017) [3].
 * **Positional Encoding:** Methods for incorporating positional information into Transformer models, including absolute and relative positional encoding schemes.
-* **Time Series Transformers:** Adaptations of the Transformer architecture for time series data, such as ConvTran (Foumani et al., 2024) [3], which introduces Time Absolute Position Encoding (tAPE) and Efficient Relative Position Encoding (eRPE).
+* **Time Series Transformers:** Adaptations of the Transformer architecture for time series data, such as ConvTran (Foumani et al., 2024) [4], which introduces Time Absolute Position Encoding (tAPE) and Efficient Relative Position Encoding (eRPE).
 * **Hyperdimensional Computing (HDC):** A computational paradigm that uses high-dimensional vectors and specific algebraic operations (binding, bundling, permutation) to represent and manipulate information in a neurally-inspired manner.
 
 ## Proposed Architecture
@@ -226,9 +226,11 @@ A summary of key findings will be updated here upon completion of all experiment
 
 [1] Pena Gomez JJ., "Beyond Addition: Enhancing Time Series Transformers with Hyperdimensional Binding", Dissertation, 2025. Available from: [link](https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-115150)
 
-[2] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. In *Advances in neural information processing systems* (pp. 5998-6008).
+[2] K. Schlegel, JJ. Pena Gomez, D. A. Rachkovskij, S. Streif and E. Osipov, "Beyond Addition: HDC Binding for Transformers’ Position Encoding applied to Time Series Classification," 2026 International Joint Conference on Neural Networks (IJCNN), Maastricht, Netherlands, 2026, pp. 1-6, doi: 10.1109/IJCNN69854.2026.11729224.
 
-[3] Foumani, M. N., Koley, S., Oudah, M., & Ganna, A. (2024). ConvTran: A Convolutional Transformer for Time Series Classification. *arXiv preprint arXiv:2402.00486*.
+[3] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. In *Advances in neural information processing systems* (pp. 5998-6008).
+
+[4] Foumani, M. N., Koley, S., Oudah, M., & Ganna, A. (2024). ConvTran: A Convolutional Transformer for Time Series Classification. *arXiv preprint arXiv:2402.00486*.
 
 ## License
 
